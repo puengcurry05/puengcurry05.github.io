@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://puengcurry05.github.io/sitemap.xml
+Sitemap: https://puengcurry05.github.io/withholding-22-calc/sitemap.xml
+Sitemap: https://puengcurry05.github.io/aiworknote-tools/sitemap.xml
