@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://puengcurry05.github.io/sitemap.xml
 Sitemap: https://puengcurry05.github.io/withholding-22-calc/sitemap.xml
 Sitemap: https://puengcurry05.github.io/aiworknote-tools/employment-insurance-2027/sitemap.xml
+Sitemap: https://puengcurry05.github.io/aiworknote-tools/seollal-2027-train/sitemap.xml
